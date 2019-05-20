@@ -3,7 +3,7 @@
 Cílem projektu je ze zdrojů, které jsme si vybrali (viz. níže) vhodně extrahovat a připravit data, které budou později použity pro vizualizaci. 
 Cílem vizualizace bude především poukázat na kriminalitu v Brně a jeho městských částech. S přihlédnutím k dostupnosti dat se budeme opírat o data z roku 2016. 
 
-V prvním kroku bude vytvořena struktura XML. Hlavní cíl našeho XML bude jednoduchost, ze kterého můžeme těžit v dalších krocích. Po vytvoření XML bude následovat jeho transformace do XSD modelu.  
+V prvním kroku bude vytvořena struktura XML. Hlavní cíl našeho XML bude jednoduchost, ze kterého můžeme těžit v dalších krocích. Po vytvoření XML bude následovat jeho transformace do XSD modelu případně jiný formální model (DTD, Relax NG).  
 
 Poté budou následovat další kroky, především pak.... 
 
