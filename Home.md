@@ -19,6 +19,7 @@ Samotná aplikace je pak vizuálně rozdělena na oblast s mapou Brna a oblast s
 
 Na závěr byla provedena optimalizace rychlosti aplikace. Původní jeden XML dokument byl rozdělen na více menších, které odpovídají zmíněným městským částem. Toto mělo pozitivní vliv na rychlost aplikace při provádění **xPath** dotazů. 
 
+Použitá data:
 
 [Obyvatelé v jednotlivých městských částech Brna](https://kod.brno.cz/dataset/1ab900d0-0401-4760-9f1d-e76ace6be5b9/resource/2636375b-c89f-4b08-be97-0a8d53380567/download/vyrocni_zprava_2016_web.pdf)
 
