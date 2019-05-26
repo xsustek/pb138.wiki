@@ -15,7 +15,7 @@ Finální produkt by měl poukázat na rozdíly nejen napříč městskými obla
 V prvním kroku byl zdroj dat převeden z formátu XLSX do formátu CSV z důvodu jednoduššího zpracování. Po analýze dat z datových sad byl vytvořen **XML** návrh, ke kterému bylo také vytvořeno **XSD**. Data jsou z CSV parsována pomocí knihovny **Opencsv**.
 Také byla vytvořena XML REST API metoda pro AJAXou aktualizaci informací, které jsou na webu. Frontend aplikace je vytvořen ve značkovacím jazyku **HTML5** s pomocí **CSS**, který využívá framework **Bootstrap**. 
 
-Samotná aplikace je pak vizuálně rozdělena na oblast s mapou Brna, kde se barevně podbarvuje vybraná oblast. Druhou část aplikace tvoří 14 údajů, které tým shledal jako nejužitečnější. Tyto informace jsou vytahovány z **XML** za pomocí **xPath** dotazů, pro které bylo nutné vytvořit v programu třídu. Všechny tyto třídy byly zdokumentovány pomocí **Javadoc**.
+Samotná aplikace je pak vizuálně rozdělena na oblast s mapou Brna a oblast s faktickými údaji. Po výběru oblasti se  barevně podbarvuje oblast, která odpovídá tomuto výběru. Druhou část aplikace tvoří 14 údajů, které projektový tým shledal jako nejužitečnější. Tyto informace jsou vytahovány z **XML** za pomocí **xPath** dotazů, pro které bylo nutné vytvořit v programu třídu. Všechny tyto třídy byly zdokumentovány pomocí **Javadoc**.
 
 Na závěr byla provedena optimalizace rychlosti aplikace. Původní jeden XML dokument byl rozdělen na více menších, které odpovídají zmíněným městským částem. Toto mělo pozitivní vliv na rychlost aplikace při provádění **xPath** dotazů. 
 
