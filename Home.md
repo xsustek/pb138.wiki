@@ -11,7 +11,8 @@ Finální produkt by měl poukázat na rozdíly nejen napříč městskými obla
 3. Kristián Kosorín, učo 456620, FI B-IN PSZD
 4. Bc. Milan Šůstek, učo 433724, FI N-AP SSME 
 
-V prvním kroku byl zdroj dat převeden z formátu XLSX do formátu CSV z důvodu jednoduššího zpracování. Po analýze dat z datových sad byl vytvořen **XML** návrh ke kterému bylo také vytvořeno **XSD**. Data jsou z CSV parsována pomocí knihovny **Opencsv**.
+
+V prvním kroku byl zdroj dat převeden z formátu XLSX do formátu CSV z důvodu jednoduššího zpracování. Po analýze dat z datových sad byl vytvořen **XML** návrh, ke kterému bylo také vytvořeno **XSD**. Data jsou z CSV parsována pomocí knihovny **Opencsv**.
 Také byla vytvořena XML REST API metoda pro AJAXou aktualizaci informací, které jsou na webu. Frontend aplikace je vytvořen ve značkovacím jazyku **HTML5** s pomocí **CSS**, který využívá framework **Bootstrap**. 
 
 Samotná aplikace je pak vizuálně rozdělena na oblast s mapou Brna, kde se barevně podbarvuje vybraná oblast. Druhou část aplikace tvoří 14 údajů, které tým shledal jako nejužitečnější. Tyto informace jsou vytahovány z **XML** za pomocí **xPath** dotazů, pro které bylo nutné vytvořit v programu třídu. Všechny tyto třídy byly zdokumentovány pomocí **Javadoc**.
